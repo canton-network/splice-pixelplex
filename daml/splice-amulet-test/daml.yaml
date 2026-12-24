@@ -6,7 +6,7 @@
 sdk-version: 3.5.2
 name: splice-amulet-test
 source: daml
-version: 0.1.31
+version: 0.1.32
 dependencies:
   - daml-prim
   - daml-stdlib
@@ -14,6 +14,8 @@ dependencies:
 data-dependencies:
   - ../splice-util/.daml/dist/splice-util-current.dar
   - ../splice-amulet/.daml/dist/splice-amulet-current.dar
+  - ../../credential-standard/splice-api-credential-record-v1/.daml/dist/splice-api-credential-record-v1-current.dar
+  - ../../credential-standard/splice-api-credential-registry-publication-v1/.daml/dist/splice-api-credential-registry-publication-v1-current.dar
 
   - ../dars/splice-api-featured-app-v1-1.0.0.dar
   - ../splice-api-reward-assignment-v1/.daml/dist/splice-api-reward-assignment-v1-current.dar
